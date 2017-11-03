@@ -10,3 +10,14 @@ There are any number of ways one can model election candidates and voters. One m
 | Totals  | Σₙ(U(n,1))   | Σₙ(U(n,2))   | Σₙ(U(n,3))   | ...
 
 These utility scores are then used to determine how any given voter will cast their ballot. The totals are used to compute Bayesian Regret. The hypothetical "best" candidate (by one definition anyway) is the one with the highest total utility scores among all voters.
+
+Different models of candidates and voters will produce very different distributions of utilities. In turn, these produce very different scores for simulated voting methods. At the moment I'm looking at regrets as a voting metric. It's not the only thing to look at, but I feel it's a good start.
+
+It would be nice to characterize the difference between voting methods without having to make too many excuses about the various ways you have modeled how voters and candidates are generated, and how their internal scoring system is mocked-up.
+
+## Common Metrics
+
+So far I have explored, a little bit, the idea of working with the total utilities of each candidate and also the covariance matrix of the candidates. To help add consistency I've sorted the candidates in order of decreasing net utility.
+
+Here's an example with five candidates:
+...
