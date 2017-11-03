@@ -19,7 +19,7 @@ It would be nice to characterize the difference between voting methods without h
 
 So far I have explored, a little bit, the idea of working with the total utilities of each candidate and also the covariance matrix of the candidates. To help add consistency I've sorted the candidates in order of decreasing net utility.
 
-Here's an example with five candidates:
+Here's an example from a single simulated election with five candidates:
 
 |                   | Cnd 1 | Cnd 2 | Cnd 3 | Cnd 4 | Cnd 5
 | --- | --- | --- | --- | --- | ---
@@ -29,3 +29,10 @@ Here's an example with five candidates:
 | Cnd 3 | 0.713708 |   0.514357 |   0.690177
 | Cnd 4 | 0.561948 |   0.541616 |   0.616816 |   0.622039
 | Cnd 5 | 0.701515 |   0.446231 |   0.638793 |   0.627623 |   0.744181
+
+So this characterizes a simulated election with, in the case of 5 candidates, 19 numbers. Okay that's inconveniently many, but it's a start. I had hoped these might resolve different regions better than they actually do, but I'm still exploring the idea and I don't think it's worthless.
+
+## Distributions
+
+Here are some results from simulated elections with 4 candidates. I plot distributions, for plurality elections, of these 13 metrics. I ran 2000 simulated elections, with randomly-drawn candidates and citizens for each one. I split the results into two groups: Those where the highest-net-utility candidate was chosen (zero regret / "optimal"), and those where that candate was not elected (non-zero regret or "suboptimal"). I normalize the two groups and histogram the 13 metrics.
+
