@@ -20,4 +20,7 @@ It would be nice to characterize the difference between voting methods without h
 So far I have explored, a little bit, the idea of working with the total utilities of each candidate and also the covariance matrix of the candidates. To help add consistency I've sorted the candidates in order of decreasing net utility.
 
 Here's an example with five candidates:
-...
+
+|                   | Cnd 1 | Cnd 2 | Cnd 3 | Cnd 4 | Cnd 5
+| --- | --- | --- | --- | --- | ---
+| Normalized regret | 0 |  0.309 | 0.515 |  1.923 | 2.252
