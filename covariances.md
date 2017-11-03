@@ -36,3 +36,6 @@ So this characterizes a simulated election with, in the case of 5 candidates, 19
 
 Here are some results from simulated elections with 4 candidates. I plot distributions, for plurality elections, of these 13 metrics. I ran 2000 simulated elections, with randomly-drawn candidates and citizens for each one. I split the results into two groups: Those where the highest-net-utility candidate was chosen (zero regret / "optimal"), and those where that candate was not elected (non-zero regret or "suboptimal"). I normalize the two groups and histogram the 13 metrics.
 
+![Histograms...](https://github.com/tcawlfield/vote-sim/raw/master/results/try6_2dob4.png)
+
+![More histograms](https://github.com/tcawlfield/vote-sim/raw/master/results/try6_2dob4c.png)
